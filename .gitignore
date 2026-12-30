@@ -1,0 +1,6 @@
+.DS_Store
+.npm/
+dist/
+docker-output*/
+node_modules/
+npm-debug.log*
