@@ -94,6 +94,18 @@ self-contained: they do not deduplicate React Native modules at the JavaScript
 module-loader level. Production hosts that need shared JavaScript modules can
 replace the bundling implementation while keeping the Forge artifact interface.
 
+## Related repositories
+
+| Repository | Role |
+| --- | --- |
+| [forge-server](https://github.com/seaooo-code/forge-server) | API, workers, build and delivery protocol |
+| [forge-console](https://github.com/seaooo-code/forge-console) | Web console and public deployment guide |
+| [forge-example-rn-feature](https://github.com/seaooo-code/forge-example-rn-feature) | Feature module built against this Common artifact |
+| [forge-example-rn-client](https://github.com/seaooo-code/forge-example-rn-client) | Android and iOS reference client |
+
 ## License
 
-Apache-2.0
+Apache-2.0. Contributions are covered by [CONTRIBUTING.md](CONTRIBUTING.md),
+community behavior by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), support by
+[SUPPORT.md](SUPPORT.md), and private vulnerability reports by
+[SECURITY.md](SECURITY.md).
